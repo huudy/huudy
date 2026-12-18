@@ -1,5 +1,7 @@
 ### Hi, I'm Paweł 👋
 
+📄 **CV:** [huudy.github.io](https://huudy.github.io) · [PDF](https://huudy.github.io/Pawel-Trenda-CV.pdf)
+
 Full-stack, cloud and AI engineer with 8+ years of commercial experience. I build serverless backends on AWS, real-time data systems, and AI agents. I also ship my own products end to end, from the database to the App Store.
 
 **Currently:** Software Engineer at **Bayer**, building a serverless AWS platform (Lambda, API Gateway, Aurora PostgreSQL, SQS/SNS, EventBridge, Bedrock) with infrastructure in AWS CDK, and developing AI agents and subagents with the Claude Agent SDK.
