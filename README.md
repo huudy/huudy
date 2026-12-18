@@ -27,7 +27,7 @@ Full-stack, cloud and AI engineer with 8+ years of commercial experience. I buil
 | [**Elka Instruktor**](https://www.elkainstruktor.pl) | Driving-licence theory exam prep for a Polish driving school: official question bank, exam simulator, offline mode, subscriptions | Next.js · Firebase · Stripe · Capacitor |
 | **SeaPrep** | Web, iOS and Android app for seafarers to train for certification tests | Next.js · Firebase · Capacitor · Redux Toolkit |
 | **GamesArena** | Sports games for kids that teach physics and maths (ice hockey, basketball), with models generated in Blender from code | three.js · Rapier · Vite |
-| **AI Agents** | Type-safe framework for building AI agents: ReAct, research and assistant agents, modular tools, multi-provider | TypeScript · Bun · LangGraph · Claude · Ollama |
+| [**AI Agents**](https://github.com/huudy/agents-ai) | Type-safe framework for building AI agents: ReAct, research and assistant agents, modular tools, multi-provider | TypeScript · Bun · LangGraph · Claude · Ollama |
 
 ---
 
